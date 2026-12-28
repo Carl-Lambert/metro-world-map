@@ -8,7 +8,7 @@ A world map drawn like a metro map: straight lines, 45° angles, rounded corners
 
 ## Try it
 
-**Online:** [carl-lambert.github.io/carte-monde-metro/en.html](https://carl-lambert.github.io/carte-monde-metro/en.html)
+**Online:** [carl-lambert.github.io/metro-world-map/en.html](https://carl-lambert.github.io/metro-world-map/en.html)
 
 **Offline:** download the folder, then open `en.html` in a browser. There is nothing to install.
 

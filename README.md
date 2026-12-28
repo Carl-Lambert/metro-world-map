@@ -8,7 +8,7 @@ Une carte du monde dessinée comme un plan de métro : droites, angles à 45°, 
 
 ## Essayer
 
-**En ligne :** [carl-lambert.github.io/carte-monde-metro](https://carl-lambert.github.io/carte-monde-metro/)
+**En ligne :** [carl-lambert.github.io/metro-world-map](https://carl-lambert.github.io/metro-world-map/)
 
 **Sans connexion :** télécharge le dossier, puis ouvre `index.html` dans un navigateur. Rien à installer.
 
