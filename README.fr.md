@@ -8,11 +8,11 @@ Une carte du monde dessinée comme un plan de métro : droites, angles à 45°, 
 
 ## Essayer
 
-**En ligne :** [carl-lambert.github.io/metro-world-map](https://carl-lambert.github.io/metro-world-map/)
+**En ligne :** [carl-lambert.github.io/metro-world-map/fr.html](https://carl-lambert.github.io/metro-world-map/fr.html)
 
-**Sans connexion :** télécharge le dossier, puis ouvre `index.html` dans un navigateur. Rien à installer.
+**Sans connexion :** télécharge le dossier, puis ouvre `fr.html` dans un navigateur. Rien à installer.
 
-- `index.html` présente le projet.
+- `fr.html` présente le projet.
 - `carte-monde-interactive.html` est la carte. Ce fichier suffit à lui seul.
 - `world-map-interactive.html` est la même carte en anglais.
 
@@ -32,6 +32,8 @@ Pour ouvrir le fichier de quelqu'un d'autre : **Modifier**, puis **Ouvrir un ré
 | [exemple-reseau.json](exemples/exemple-reseau.json) | Un petit réseau pour débuter |
 | [exemple-marin.json](exemples/exemple-marin.json) | Quatre routes de la mer |
 | [exemple-colomb.json](exemples/exemple-colomb.json) | Les quatre voyages de Christophe Colomb |
+| [exemple-magellan.json](exemples/exemple-magellan.json) | Le premier tour du monde, de Magellan à Elcano |
+| [exemple-gama.json](exemples/exemple-gama.json) | Les trois voyages de Vasco de Gama |
 
 Les mêmes exemples existent en anglais dans le dossier `exemples`.
 

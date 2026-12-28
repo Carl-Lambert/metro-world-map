@@ -8,11 +8,11 @@ A world map drawn like a metro map: straight lines, 45° angles, rounded corners
 
 ## Try it
 
-**Online:** [carl-lambert.github.io/metro-world-map/en.html](https://carl-lambert.github.io/metro-world-map/en.html)
+**Online:** [carl-lambert.github.io/metro-world-map](https://carl-lambert.github.io/metro-world-map/)
 
-**Offline:** download the folder, then open `en.html` in a browser. There is nothing to install.
+**Offline:** download the folder, then open `index.html` in a browser. There is nothing to install.
 
-- `en.html` presents the project.
+- `index.html` presents the project.
 - `world-map-interactive.html` is the map. It works on its own.
 - `carte-monde-interactive.html` is the same map in French.
 
@@ -32,6 +32,8 @@ To open someone else's file: **Edit**, then **Open a network**. The format and i
 | [example-network.json](exemples/example-network.json) | A small network to start with |
 | [example-sea-routes.json](exemples/example-sea-routes.json) | Four sea routes |
 | [example-columbus.json](exemples/example-columbus.json) | The four voyages of Christopher Columbus |
+| [example-magellan.json](exemples/example-magellan.json) | The first voyage around the world, from Magellan to Elcano |
+| [example-da-gama.json](exemples/example-da-gama.json) | The three voyages of Vasco da Gama |
 
 ## Privacy
 
