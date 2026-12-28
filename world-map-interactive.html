@@ -320,7 +320,7 @@ const non=(t,L)=>avis(t,L,false,'adr');let u=null;try{u=new URL(a,location.href)
 try{if(!u||!/^https?:$/.test(u.protocol))non('Network not opened.',[location.protocol==='file:'?'Put the map on a website: the browser blocks this from a file on your computer.':'The file address must start with https://.']);
 else{let b=null;try{const r=await fetch(u,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(15000)});if(!r.ok)non('Network not opened.',[`The site answers ${r.status} for ${u.href.slice(0,200)}`]);else b=+r.headers.get('content-length')>2097152?{byteLength:2097153}:await r.arrayBuffer()}
 catch(e){non('Network not opened.',['File not found or access refused. If the file is on a different site from the map, that site must allow it (CORS).'])}
-if(b){while(!W)await new Promise(r=>setTimeout(r,50));invite=true;if(!ouvre(b)){invite=false;$('adr').innerHTML=$('err').innerHTML;$('adr').className='avis';$('adr').hidden=false;avis('')}}}}
+if(b){while(!W)await new Promise(r=>setTimeout(r,50));invite=true;if(ouvre(b))fitLine(false);else{invite=false;$('adr').innerHTML=$('err').innerHTML;$('adr').className='avis';$('adr').hidden=false;avis('')}}}}
 finally{document.body.classList.remove('charge')}})();
 // ---- fichier de réseau (« carte-reseau », version 1) : regles-reseau.md donne les règles numérotées ----
 // lit et contrôle le texte ; rend {err, rem, st} : erreurs (rien n'est ouvert), remarques, nouvel état
