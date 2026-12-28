@@ -8,7 +8,9 @@ Une carte du monde dessinée comme un plan de métro : droites, angles à 45°, 
 
 ## Essayer
 
-Télécharge le dossier, puis ouvre `index.html` dans un navigateur. Rien à installer, et aucune connexion n'est nécessaire.
+**En ligne :** [carl-lambert.github.io/carte-monde-metro](https://carl-lambert.github.io/carte-monde-metro/)
+
+**Sans connexion :** télécharge le dossier, puis ouvre `index.html` dans un navigateur. Rien à installer.
 
 - `index.html` présente le projet.
 - `carte-monde-interactive.html` est la carte. Ce fichier suffit à lui seul.
