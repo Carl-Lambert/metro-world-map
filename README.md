@@ -21,7 +21,9 @@ A world map drawn like a metro map: straight lines, 45° angles, rounded corners
 1. In the map, click **Edit**.
 2. Place your cities and connect them.
 3. Under **Legend**, name up to 3 symbols, then tick them city by city.
-4. Fill in **Create my network file** and share the resulting `.json` file.
+4. Under **Share my network**, give it a title, then click **Copy the link to my network**.
+
+The network is stored in the link itself, so there is no file to host. For a very large network, use **Create the file** instead.
 
 To open someone else's file: **Edit**, then **Open a network**. The format and its 21 rules are in [network-rules.md](network-rules.md).
 

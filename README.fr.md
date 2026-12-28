@@ -21,7 +21,9 @@ Une carte du monde dessinée comme un plan de métro : droites, angles à 45°, 
 1. Dans la carte, clique sur **Modifier**.
 2. Place tes villes et relie-les.
 3. Sous **Légende**, nomme jusqu'à 3 signes, puis coche-les ville par ville.
-4. Remplis **Créer le fichier de mon réseau** et partage le fichier `.json` obtenu.
+4. Sous **Partager mon réseau**, donne un titre, puis clique sur **Copier le lien de mon réseau**.
+
+Le réseau est rangé dans le lien : il n'y a pas de fichier à héberger. Pour un très grand réseau, utilise plutôt **Créer le fichier**.
 
 Pour ouvrir le fichier de quelqu'un d'autre : **Modifier**, puis **Ouvrir un réseau**. Le format et ses 21 règles sont dans [regles-reseau.md](regles-reseau.md).
 

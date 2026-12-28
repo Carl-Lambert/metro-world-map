@@ -3,7 +3,7 @@
 Pour ouvrir un fichier : dans `carte-monde-interactive.html`, clique sur **Modifier**, puis **Ouvrir un réseau**.
 Pour débuter, copie `exemples/exemple-reseau.json` et change les villes.
 
-Pour créer un fichier sans écrire de JSON : dessine ta ligne sur la carte, puis, dans **Modifier**, remplis **Créer le fichier de mon réseau** et clique sur **Créer le fichier**.
+Pour créer un fichier sans écrire de JSON : dessine ta ligne sur la carte, puis, dans **Modifier**, remplis **Partager mon réseau** et clique sur **Créer le fichier**.
 Tes notes de ville n'y sont ajoutées que si tu coches la case.
 
 Pour les signes : dans **Modifier**, nomme jusqu'à 3 signes sous **Légende**, puis clique sur une ville et coche les siens.

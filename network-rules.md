@@ -3,7 +3,7 @@
 To open a file: in `world-map-interactive.html`, click **Edit**, then use **Open a network**.
 To get started, copy `exemples/example-network.json` and change the cities.
 
-To create a file without writing JSON: draw your line on the map, then, in **Edit**, fill in **Create my network file** and click **Create the file**.
+To create a file without writing JSON: draw your line on the map, then, in **Edit**, fill in **Share my network** and click **Create the file**.
 Your city notes are only included if you tick the box.
 
 For symbols: in **Edit**, name up to 3 symbols under **Legend**, then click a city and tick the ones it should have.

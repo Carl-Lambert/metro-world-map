@@ -59,7 +59,7 @@ body:not(.edit) .tools{display:none}
 #lines button[aria-pressed=true]{background:var(--c);color:var(--t);font-weight:700}#lines button[aria-pressed=true]::before{background:var(--t)}
 #leg{position:absolute;left:16px;top:16px;background:var(--bg);border:1px solid var(--ink);padding:9px 14px;font-size:15px;line-height:1.3;max-width:calc(100% - 150px);pointer-events:none;display:flex;flex-wrap:wrap;gap:4px 16px}#leg p{margin:0;display:flex;align-items:center;gap:8px}#leg i{width:12px;height:12px;flex:none;border:2.5px solid var(--c);background:#fff}#leg i.petit{width:8px;height:8px;margin:0 2px;border:0;background:var(--c)}#leg i.plein{background:light-dark(#29414f,#93b1c1);border-color:light-dark(#29414f,#93b1c1)}@media(max-width:600px){#leg{left:12px;top:12px;padding:7px 10px;font-size:13px;max-width:calc(100% - 126px);flex-direction:column}}#leg[hidden],body.edit #leg,#leg:has(+#card:not([hidden])){display:none}
 .sg label.row{margin:6px 0;flex-wrap:nowrap}.sg input:not([type=checkbox]){flex:1;min-width:0}.sg input[type=checkbox],.sg i{flex:none}.sg i{width:14px;height:14px;margin:0 4px;border:2.5px solid var(--c);background:#fff}.sg i.plein{background:light-dark(#29414f,#93b1c1);border-color:light-dark(#29414f,#93b1c1)}.sg i.petit{width:8px;height:8px;margin:0 7px;border:0;background:var(--c)}.sg i.aucun{height:0;border:0;border-top:2px dashed #7f929c;background:none}
-.avis{border:1px solid var(--ink);border-left:6px solid #e4002b;padding:10px 12px;font-size:15px}.avis.ok{border-left-color:var(--ink)}.avis ul{margin:6px 0 0;padding-left:18px;max-height:240px;overflow:auto}.avis li{margin:4px 0;overflow-wrap:anywhere}#pro{border:1px solid var(--ink);padding:10px 12px;font-size:15px;overflow-wrap:anywhere}#pro p{margin:4px 0}.fi label.m{display:block;margin:8px 0 2px}.fi input:not([type=checkbox]),.fi select{width:100%}.fi label.row{margin:10px 0;flex-wrap:nowrap}.fi label.row input{flex:none}#crr{margin-top:12px}
+.avis{border:1px solid var(--ink);border-left:6px solid #e4002b;padding:10px 12px;font-size:15px}.avis.ok{border-left-color:var(--ink)}.avis ul{margin:6px 0 0;padding-left:18px;max-height:240px;overflow:auto}.avis li{margin:4px 0;overflow-wrap:anywhere}#pro{border:1px solid var(--ink);padding:10px 12px;font-size:15px;overflow-wrap:anywhere}#pro p{margin:4px 0}.fi label.m{display:block;margin:8px 0 2px}.fi input:not([type=checkbox]),.fi select{width:100%}.fi label.row{margin:10px 0;flex-wrap:nowrap}.fi label.row input{flex:none}#crr{margin-top:12px}.fi>button{display:block;width:100%;margin:-1px 0 0}#f-lien{margin-top:12px}#crr a{color:inherit}#crr textarea{display:block;width:100%;margin:10px 0;font-size:14px;overflow-wrap:anywhere}
 #card{position:absolute;left:16px;top:16px;max-width:min(300px,calc(100% - 140px));background:var(--bg);border:1px solid var(--ink);padding:0 0 0 16px;display:flex;gap:12px;align-items:stretch}
 #card>div{padding:10px 0}#card strong{font-size:19px;line-height:1.15}
 #card button{border:0;border-left:1px solid var(--line);width:44px;padding:0;flex:none;font-size:20px}
@@ -96,14 +96,14 @@ details>*+*{margin-top:8px}label.row{cursor:pointer}
 <div id="pro" hidden></div><h2 id="gl">Grandes lignes</h2><div id="nets"></div><button id="newnet">Créer ma ligne</button>
 <h2>Légende</h2><p class="m">Nomme jusqu’à 3 signes. Clique ensuite sur une ville pour lui en donner. Vide un nom pour retirer le signe.</p><div id="sgn" class="sg"></div>
 <h2>Ouvrir un réseau</h2><p><label class="m" for="imp">Fichier de réseau ou sauvegarde (.json). Il reste sur ton ordinateur.</label><input type="file" id="imp" accept=".json,application/json"></p><div id="err" class="avis" role="alert" hidden></div>
-<h2>Créer le fichier de mon réseau</h2><div class="fi"><p class="m">Pour le partager ou le rouvrir ici. Rien n’est envoyé.</p>
+<h2>Partager mon réseau</h2><div class="fi"><p class="m">Par un lien, sur un site ou dans un fichier. Rien n’est envoyé à un serveur.</p>
 <label class="m" for="f-quoi">Contenu</label><select id="f-quoi"><option value="une">La ligne affichée</option><option value="tout">Toutes les lignes</option></select>
 <label class="m" for="f-titre">Titre</label><input id="f-titre" maxlength="80" autocomplete="off">
 <label class="m" for="f-auteur">Auteur (facultatif)</label><input id="f-auteur" maxlength="80" autocomplete="off">
 <label class="m" for="f-source">Source des données (facultatif)</label><input id="f-source" maxlength="300" autocomplete="off">
 <label class="m" for="f-licence">Licence (facultatif), par exemple CC-BY-4.0</label><input id="f-licence" maxlength="60" autocomplete="off">
 <label class="row"><input type="checkbox" id="f-notes"> Ajouter mes notes de ville, lisibles par tous</label>
-<button id="f-ok" class="p">Créer le fichier</button></div><div id="crr" class="avis" role="status" hidden></div>
+<button id="f-lien" class="p">Copier le lien de mon réseau</button><button id="f-site">Copier la ligne pour un site</button><button id="f-ok">Créer le fichier</button><p class="m">Le lien contient ton réseau : toute personne qui l’a peut le lire. Si tu changes ton réseau, copie un nouveau lien.</p></div><div id="crr" class="avis" role="status" hidden></div>
 <h2 id="lh">Villes du réseau</h2><div id="list"></div>
 <details id="bulk"><summary>Ajouter une liste de villes</summary>
 <textarea id="bt" rows="3" placeholder="Paris, Londres, Tokyo, Dakar" aria-label="Liste de villes"></textarea>
@@ -314,11 +314,20 @@ function met(){garde=JSON.stringify(S);if(invite)return;try{localStorage.setItem
 function ferme(){if(invite){location.href=location.pathname;return}let o=null;try{o=clean(JSON.parse(garde||localStorage.getItem(AV)))}catch(e){}S=o||first();garde=null;sel=from=null;last='';avis('');save();fitLine();say('Réseau fermé. Ta carte est revenue comme avant.')}
 $('pro').addEventListener('click',e=>{if(e.target.id==='ferme')ferme()});
 $('imp').onchange=async e=>{const f=e.target.files[0];if(!f)return;const b=f.size>2097152?{byteLength:f.size}:await f.arrayBuffer();e.target.value='';ouvre(b)};
+// ---- réseau rangé dans le lien, après # : « z » = compressé, « j » = tel quel, puis base64url. Cette partie n'est jamais envoyée au serveur ----
+const PUB='https://carl-lambert.github.io/metro-world-map/carte-monde-interactive.html',LMAX=30000,LLONG=8000,dansLien=()=>{const p=new URLSearchParams(location.hash.slice(1));return p.get('reseau')||p.get('network')||''};
+const passe=(b,f)=>new Blob([b]).stream().pipeThrough(f);
+async function range(txt){const b=new TextEncoder().encode(txt);let k='j',u=b;try{u=new Uint8Array(await new Response(passe(b,new CompressionStream('deflate-raw'))).arrayBuffer());k='z'}catch(e){}let s='';for(const c of u)s+=String.fromCharCode(c);return k+btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+// rend les octets du fichier ; la lecture s'arrête au-delà de 2 Mo, même si le lien est court
+async function sort(s){if(!/^[zj][\w-]+$/.test(s))throw 0;const u=Uint8Array.from(atob(s.slice(1).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));if(s[0]==='j')return u;
+const r=passe(u,new DecompressionStream('deflate-raw')).getReader(),L=[];let n=0;for(;;){const{done,value}=await r.read();if(done)break;n+=value.length;if(n>2097152){r.cancel().catch(()=>{});return{byteLength:n}}L.push(value)}return new Uint8Array(await new Blob(L).arrayBuffer())}
+addEventListener('hashchange',()=>{if(invite||dansLien())location.reload()});
 // ---- réseau donné dans l'adresse : ?reseau=fichier.json ou ?network=file.json, mêmes contrôles qu'un fichier ouvert à la main ----
-(async()=>{const p=new URLSearchParams(location.search),a=(p.get('reseau')||p.get('network')||'').trim();if(!a)return;document.body.classList.add('charge');
+(async()=>{const p=new URLSearchParams(location.search),h=dansLien(),a=(p.get('reseau')||p.get('network')||'').trim();if(!a&&!h)return;document.body.classList.add('charge');
 const non=(t,L)=>avis(t,L,false,'adr');let u=null;try{u=new URL(a,location.href)}catch(e){}
-try{if(!u||!/^https?:$/.test(u.protocol))non('Réseau non ouvert.',[location.protocol==='file:'?'Mets la carte sur un site : le navigateur bloque cette lecture depuis un fichier de ton ordinateur.':'L’adresse du fichier doit commencer par https://.']);
-else{let b=null;try{const r=await fetch(u,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(15000)});if(!r.ok)non('Réseau non ouvert.',[`Le site répond ${r.status} pour ${u.href.slice(0,200)}`]);else b=+r.headers.get('content-length')>2097152?{byteLength:2097153}:await r.arrayBuffer()}
+try{if(!h&&(!u||!/^https?:$/.test(u.protocol)))non('Réseau non ouvert.',[location.protocol==='file:'?'Mets la carte sur un site : le navigateur bloque cette lecture depuis un fichier de ton ordinateur.':'L’adresse du fichier doit commencer par https://.']);
+else{let b=null;if(h)try{b=await sort(h)}catch(e){non('Réseau non ouvert.',['Le lien est incomplet ou abîmé. Demande à la personne de te l’envoyer à nouveau.'])}
+else try{const r=await fetch(u,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(15000)});if(!r.ok)non('Réseau non ouvert.',[`Le site répond ${r.status} pour ${u.href.slice(0,200)}`]);else b=+r.headers.get('content-length')>2097152?{byteLength:2097153}:await r.arrayBuffer()}
 catch(e){non('Réseau non ouvert.',['Fichier introuvable ou lecture refusée. Si le fichier est sur un autre site que la carte, ce site doit l’autoriser (CORS).'])}
 if(b){while(!W)await new Promise(r=>setTimeout(r,50));invite=true;if(ouvre(b))fitLine(false);else{invite=false;$('adr').innerHTML=$('err').innerHTML;$('adr').className='avis';$('adr').hidden=false;avis('')}}}}
 finally{document.body.classList.remove('charge')}})();
@@ -386,13 +395,25 @@ const par=(w||[]).filter((q,j)=>!q[2]&&!w[j+1]?.[2]).map(q=>{const[x,y]=deproj(q
 lignes.push({nom:n.name.trim()||'Ligne '+(i+1),couleur:n.color,...(n.info?{texte:n.info}:{}),villes:[...new Set(I.values())],liaisons:li})}
 const d=new Date(),o={format:'carte-reseau',version:1,titre:f.titre.trim()};for(const k of['auteur','source'])if(f[k]?.trim())o[k]=f[k].trim();o.date=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(v=>String(v).padStart(2,'0')).join('-');if(f.licence?.trim())o.licence=f.licence.trim();
 const G=sig().filter(g=>S.meta||nets.some(n=>n.nodes.some(p=>p.s?.includes(g.id))));if(G.length)o.signes=Object.fromEntries(G.map(g=>[g.id,{nom:g.nom,dessin:g.dessin}]));o.villes=[...V.values()];o.lignes=lignes;return o}
-function cree(){const non=(L)=>{avis('Fichier non créé.',L,false,'crr');return null},f=Object.fromEntries(CF.map(k=>[k,$('f-'+k).value])),nets=$('f-quoi').value==='tout'?S.nets:[net()];
+function cree(lien){const non=(L)=>{avis(lien?'Lien non créé.':'Fichier non créé.',L,false,'crr');return null},f=Object.fromEntries(CF.map(k=>[k,$('f-'+k).value])),nets=$('f-quoi').value==='tout'?S.nets:[net()];
 if(!f.titre.trim()){$('f-titre').focus();return non(['Donne un titre à ton réseau.'])}if(!nets.some(n=>n.nodes.length))return non(['Il n’y a pas encore de ville. Place au moins une ville sur la carte.']);
 const o=ecrire(nets,f,$('f-notes').checked),txt=JSON.stringify(o,null,2)+'\n';if(new Blob([txt]).size>2097152)return non(['Règle 3. Le fichier dépasse 2 Mo.']);const x=lire(txt);if(x.err.length)return non(x.err);
 const pl=nets.filter(n=>n.nodes.length),loin=new Set();x.st.nets.forEach((n,i)=>{for(const p of n.nodes)if(!pl[i].nodes.some(q=>(q.n.trim()||'Ville')===p.n&&Math.hypot(q.x-p.x,q.y-p.y)<4))loin.add(p.n)});
 const rem=[...x.rem];if(loin.size)rem.push(`Un peu déplacée à l’ouverture (règle 8) : ${[...loin].slice(0,8).join(', ')}${loin.size>8?'…':''}.`);const pac=x.st.nets.reduce((a,n,i)=>a+n.links.filter(l=>l[2]?.some(q=>q[2])).length-pl[i].links.filter(l=>l[2]?.some(q=>q[2])).length,0);if(pac>0)rem.push(`${pac} liaison${pac>1?'s':''} ${pac>1?"passeront":"passera"} par le Pacifique à l’ouverture (règle 18).`);if($('f-notes').checked&&pl.some(n=>n.nodes.some(p=>p.note.trim().length>200)))rem.push('Une note dépasse 200 caractères : elle est coupée dans le fichier.');
+if(lien)return{txt:JSON.stringify(o),titre:o.titre,rem};
 const nv=o.villes.length,nl=o.lignes.length,nom=(slug(o.titre)||'reseau')+'.json';avis(`Fichier créé : ${nom} (${nl} ligne${nl>1?'s':''}, ${nv} ville${nv>1?'s':''}).`,rem,true,'crr');return{nom,txt}}
 $('f-ok').onclick=()=>{const r=cree();if(r)give(r.nom,new Blob([r.txt],{type:'application/json'}))};
+// la copie part dans le geste du clic (exigé par Safari) ; si elle est bloquée, le texte reste à copier à la main
+async function copie(site){const r=cree(true);if(!r)return;const base=/^https?:$/.test(location.protocol)?location.origin+location.pathname:PUB;
+const pret=range(r.txt).then(z=>{const l=base+'#reseau='+z;return{l,t:site?`<iframe src="${l}" title="${esc(r.titre)}" width="100%" height="700" style="border:0"></iframe>`:l}});
+let ok=false;const trop=pret.then(q=>q.l.length>LMAX);
+const doc=pret.then(q=>{if(q.l.length>LMAX)throw 0;return new Blob([q.t],{type:'text/plain'})});doc.catch(()=>{});
+try{await navigator.clipboard.write([new ClipboardItem({'text/plain':doc})]);ok=true}catch(e){if(!await trop)try{await navigator.clipboard.writeText((await pret).t);ok=true}catch(e){}}
+const{l,t}=await pret;if(await trop)return avis('Lien non créé.',['Ton réseau est trop grand pour un lien. Crée plutôt le fichier.'],false,'crr');
+const rem=[...r.rem];if(!site&&l.length>LLONG)rem.push(`Lien très long (${l.length} caractères) : une messagerie peut le couper. Essaie-le avant de le partager.`);
+avis(!ok?'Le navigateur bloque la copie. Copie ce texte :':site?'Ligne copiée. Colle-la dans la page de ton site.':'Lien copié.',rem,ok,'crr');
+$('crr').insertAdjacentHTML('beforeend',`<textarea id="f-txt" rows="3" readonly aria-label="Texte à copier">${esc(t)}</textarea><a href="${esc(l)}" target="_blank" rel="noopener">Essayer le lien</a>`);if(!ok){$('f-txt').focus();$('f-txt').select()}}
+$('f-lien').onclick=()=>copie(false);$('f-site').onclick=()=>copie(true);
 for(const k of CF)$('f-'+k).addEventListener('change',e=>{const v=e.target.value.trim();if(S.meta){if(k==='titre'&&!v)return;S.meta[k]=v;save()}else{fiche[k]=v;try{localStorage.setItem(KEY+'-fiche',JSON.stringify(fiche))}catch(e){}}});
 let modeF=null;function formu(){const m=S.meta;for(const k of CF){const e=$('f-'+k);if(document.activeElement!==e)e.value=(m||fiche)[k]||''}const q=$('f-quoi');q.options[0].text='La ligne affichée : '+net().name;q.options[1].text=`Toutes les lignes (${S.nets.length})`;if(modeF!==!!m){modeF=!!m;q.value=m?'tout':'une'}}
 // ---- légende et signes choisis depuis la carte : 3 signes au maximum, un dessin par signe ----
