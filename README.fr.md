@@ -25,6 +25,15 @@ Une carte du monde dessinée comme un plan de métro : droites, angles à 45°, 
 
 Pour ouvrir le fichier de quelqu'un d'autre : **Modifier**, puis **Ouvrir un réseau**. Le format et ses 21 règles sont dans [regles-reseau.md](regles-reseau.md).
 
+## Mettre son réseau sur son site
+
+```html
+<iframe src="https://carl-lambert.github.io/metro-world-map/carte-monde-interactive.html?reseau=https://ton-site.org/mon-reseau.json"
+  title="Carte de mon réseau" width="100%" height="700" style="border:0"></iframe>
+```
+
+Le guide complet : [Pour les développeurs](https://carl-lambert.github.io/metro-world-map/developpeurs.html).
+
 ## Exemples
 
 | Fichier | Contenu |
@@ -39,7 +48,7 @@ Les mêmes exemples existent en anglais dans le dossier `exemples`.
 
 ## Vie privée
 
-La carte n'envoie rien sur Internet. Ton travail est gardé dans ton navigateur, sur ton appareil.
+La carte n'envoie rien sur Internet. Si l'adresse indique un réseau, elle télécharge seulement ce fichier. Ton travail est gardé dans ton navigateur, sur ton appareil.
 
 ## Limites connues
 

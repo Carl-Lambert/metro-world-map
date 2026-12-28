@@ -25,6 +25,15 @@ A world map drawn like a metro map: straight lines, 45° angles, rounded corners
 
 To open someone else's file: **Edit**, then **Open a network**. The format and its 21 rules are in [network-rules.md](network-rules.md).
 
+## Put your network on your site
+
+```html
+<iframe src="https://carl-lambert.github.io/metro-world-map/world-map-interactive.html?network=https://your-site.org/my-network.json"
+  title="Map of my network" width="100%" height="700" style="border:0"></iframe>
+```
+
+Full guide: [For developers](https://carl-lambert.github.io/metro-world-map/developers.html).
+
 ## Examples
 
 | File | Content |
@@ -37,7 +46,7 @@ To open someone else's file: **Edit**, then **Open a network**. The format and i
 
 ## Privacy
 
-The map sends nothing over the Internet. Your work is kept in your browser, on your device.
+The map sends nothing over the Internet. If the address names a network, it only downloads that file. Your work is kept in your browser, on your device.
 
 ## Known limits
 

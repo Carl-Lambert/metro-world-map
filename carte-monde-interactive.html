@@ -65,7 +65,7 @@ body:not(.edit) .tools{display:none}
 #card button{border:0;border-left:1px solid var(--line);width:44px;padding:0;flex:none;font-size:20px}
 #tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:5px 10px;font-size:15px;transform:translate(12px,14px);white-space:nowrap;z-index:3}
 #msg{position:absolute;left:50%;top:80px;transform:translateX(-50%);z-index:4;width:max-content;background:var(--ink);color:var(--bg);padding:11px 18px;max-width:88%;text-align:center}
-#tip:empty,#msg:empty,[hidden]{display:none!important}
+#adr{position:absolute;left:16px;top:16px;z-index:4;background:var(--bg);max-width:min(460px,calc(100% - 150px));max-height:60%;overflow:auto}.charge #map,.charge #mer,.charge #bar,.charge #leg{visibility:hidden}#tip:empty,#msg:empty,[hidden]{display:none!important}
 #res{list-style:none;margin:0;padding:0}#res button{width:100%;text-align:left;border-top:0;display:flex;align-items:center;justify-content:space-between;gap:8px}
 small,.m{color:var(--mut);font-size:14px}
 #nets>div{border:1px solid var(--line);padding:10px;margin-bottom:-1px;position:relative}
@@ -86,7 +86,7 @@ details>*+*{margin-top:8px}label.row{cursor:pointer}
 <div class="zoom"><button id="ed" aria-expanded="false" aria-controls="side">Modifier</button><button id="zi" aria-label="Zoomer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></button><button id="zo" aria-label="Dézoomer"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14"/></svg></button><button id="zf" aria-label="Voir le monde entier">Tout</button><button id="fs" aria-label="Plein écran" title="Plein écran"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg></button><button id="th"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg></button></div>
 <div id="leg" hidden></div><div id="card" hidden></div>
 <div id="bar"><div id="pas"><div id="num" aria-hidden="true"></div><div id="txt"><p id="info" class="m" aria-live="polite"></p><p id="mot" aria-live="polite" hidden></p></div><button id="prec" aria-label="Ville précédente"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4M9 5l-5 5 5 5"/></svg><span>Précédent</span></button><button id="suiv" aria-label="Ville suivante"><span>Suivant</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button></div><div id="lines" role="group" aria-label="Choisir la ligne affichée"></div></div>
-<div id="tip"></div><div id="msg" role="status"></div>
+<div id="adr" class="avis" role="alert" hidden></div><div id="tip"></div><div id="msg" role="status"></div>
 </main>
 <aside id="side" hidden>
 <h1>Carte du monde interactive</h1>
@@ -140,8 +140,10 @@ if(!S.meta)for(const n of S.nets){const l=D.lignes.find(l=>l.name===n.name),sig=
 if(!S.meta){const vi=new Map(D.villes.map(v=>[v.c+'|'+v.n,v])),or=new Map(D.lignes.flatMap(l=>l.nodes).map(p=>[p.id+'|'+p.n,p]));for(const n of S.nets)for(const p of n.nodes){const q=(p.c&&vi.get(p.c+'|'+p.n))||or.get(p.id+'|'+p.n);if(q){p.x=q.x;p.y=q.y}}}
 let mode='see',sel=null,from=null,un=[],re=[],cur=JSON.stringify(S),V={k:1,x:0,y:0},K0=1,W=0,H=0,hov=null;
 const net=()=>S.nets.find(n=>n.id===S.act)||S.nets[0],find=id=>{for(const n of S.nets){const p=n.nodes.find(p=>p.id===id);if(p)return{n,p}}};
+// réseau reçu par l'adresse : rien n'est écrit, la carte enregistrée du visiteur reste intacte
+let invite=false;
 function save(){stop();const s=JSON.stringify(S);if(s!==cur){un.push(cur);if(un.length>100)un.shift();re=[];cur=s}store();ui()}
-function store(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function store(){if(invite)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function hist(a,b){if(!a.length)return;stop();b.push(cur);cur=a.pop();S=JSON.parse(cur);if(!find(sel))sel=null;from=null;store();ui()}
 let mt;function say(t,ms=3200){$('msg').textContent=t;clearTimeout(mt);if(ms)mt=setTimeout(()=>$('msg').textContent='',ms)}
 
@@ -308,10 +310,18 @@ if(o&&!o.format&&Array.isArray(o.nets)){const c=clean(o);if(!c)return avis('Fich
 const x=lire(txt);if(x.err.length)return avis(`Fichier non ouvert : ${x.err.length} erreur${x.err.length>1?'s':''}. Rien n’a changé.`,x.err),false;
 if(!S.meta)met();S=clean(x.st);sel=from=null;last='';save();avis(x.rem.length?`Réseau ouvert, avec ${x.rem.length} remarque${x.rem.length>1?'s':''}`:'Réseau ouvert.',x.rem,true);fitLine();joue();return true}
 // la carte en cours est mise de côté avant d'ouvrir un réseau, et rendue à la fermeture
-function met(){garde=JSON.stringify(S);try{localStorage.setItem(AV,garde)}catch(e){}}
-function ferme(){let o=null;try{o=clean(JSON.parse(garde||localStorage.getItem(AV)))}catch(e){}S=o||first();garde=null;sel=from=null;last='';avis('');save();fitLine();say('Réseau fermé. Ta carte est revenue comme avant.')}
+function met(){garde=JSON.stringify(S);if(invite)return;try{localStorage.setItem(AV,garde)}catch(e){}}
+function ferme(){if(invite){location.href=location.pathname;return}let o=null;try{o=clean(JSON.parse(garde||localStorage.getItem(AV)))}catch(e){}S=o||first();garde=null;sel=from=null;last='';avis('');save();fitLine();say('Réseau fermé. Ta carte est revenue comme avant.')}
 $('pro').addEventListener('click',e=>{if(e.target.id==='ferme')ferme()});
 $('imp').onchange=async e=>{const f=e.target.files[0];if(!f)return;const b=f.size>2097152?{byteLength:f.size}:await f.arrayBuffer();e.target.value='';ouvre(b)};
+// ---- réseau donné dans l'adresse : ?reseau=fichier.json ou ?network=file.json, mêmes contrôles qu'un fichier ouvert à la main ----
+(async()=>{const p=new URLSearchParams(location.search),a=(p.get('reseau')||p.get('network')||'').trim();if(!a)return;document.body.classList.add('charge');
+const non=(t,L)=>avis(t,L,false,'adr');let u=null;try{u=new URL(a,location.href)}catch(e){}
+try{if(!u||!/^https?:$/.test(u.protocol))non('Réseau non ouvert.',[location.protocol==='file:'?'Mets la carte sur un site : le navigateur bloque cette lecture depuis un fichier de ton ordinateur.':'L’adresse du fichier doit commencer par https://.']);
+else{let b=null;try{const r=await fetch(u,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(15000)});if(!r.ok)non('Réseau non ouvert.',[`Le site répond ${r.status} pour ${u.href.slice(0,200)}`]);else b=+r.headers.get('content-length')>2097152?{byteLength:2097153}:await r.arrayBuffer()}
+catch(e){non('Réseau non ouvert.',['Fichier introuvable ou lecture refusée. Si le fichier est sur un autre site que la carte, ce site doit l’autoriser (CORS).'])}
+if(b){while(!W)await new Promise(r=>setTimeout(r,50));invite=true;if(!ouvre(b)){invite=false;$('adr').innerHTML=$('err').innerHTML;$('adr').className='avis';$('adr').hidden=false;avis('')}}}}
+finally{document.body.classList.remove('charge')}})();
 // ---- fichier de réseau (« carte-reseau », version 1) : regles-reseau.md donne les règles numérotées ----
 // lit et contrôle le texte ; rend {err, rem, st} : erreurs (rien n'est ouvert), remarques, nouvel état
 const proj=(lon,lat)=>[6971.7+16.4*lon,5689.8-16.7*71.6197*Math.log(Math.tan(Math.PI/4+.4*Math.max(-90,Math.min(90,lat))*Math.PI/180))];
