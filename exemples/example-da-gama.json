@@ -1,0 +1,377 @@
+{
+  "format": "carte-reseau",
+  "version": 1,
+  "titre": "The three voyages of Vasco da Gama",
+  "source": "Dates from Wikipedia and the journal of the first voyage (Project Gutenberg). Simplified routes.",
+  "date": "2026-12-28",
+  "licence": "CC-BY-4.0",
+  "signes": {
+    "europe": {
+      "nom": "European port",
+      "dessin": "plein"
+    },
+    "etape": {
+      "nom": "Stop",
+      "dessin": "vide"
+    },
+    "passage": {
+      "nom": "Passage",
+      "dessin": "petit"
+    }
+  },
+  "villes": [
+    {
+      "id": "lisbonne",
+      "nom": "Lisbon",
+      "pays": "PT",
+      "lat": 38.7,
+      "lon": -9.1,
+      "signes": [
+        "europe"
+      ],
+      "texte": "Departures on 8 July 1497, in February 1502 and on 9 April 1524. The first return is in late August or September 1499."
+    },
+    {
+      "id": "cap-vert",
+      "nom": "Cape Verde",
+      "pays": "CV",
+      "lat": 15.42,
+      "lon": -22.55,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Stop at Santiago on 27 July 1497, for water, meat and wood."
+    },
+    {
+      "id": "sainte-helene",
+      "nom": "St Helena Bay",
+      "pays": "ZA",
+      "lat": -31.84,
+      "lon": 17.46,
+      "signes": [
+        "etape"
+      ],
+      "texte": "First land, in November 1497, after a wide loop through the South Atlantic."
+    },
+    {
+      "id": "bonne-esperance",
+      "nom": "Cape of Good Hope",
+      "pays": "ZA",
+      "lat": -35.05,
+      "lon": 18.31,
+      "signes": [
+        "passage"
+      ],
+      "texte": "Rounded on 22 November 1497."
+    },
+    {
+      "id": "mossel",
+      "nom": "Mossel Bay",
+      "pays": "ZA",
+      "lat": -35.47,
+      "lon": 22.46,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Stop in late November 1497. The Portuguese call it São Brás."
+    },
+    {
+      "id": "mozambique",
+      "nom": "Island of Mozambique",
+      "pays": "MZ",
+      "lat": -14.99,
+      "lon": 40.99,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrival on 2 March 1498. Also a stop on the way out and back on the second voyage."
+    },
+    {
+      "id": "kilwa",
+      "nom": "Kilwa",
+      "pays": "TZ",
+      "lat": -8.85,
+      "lon": 40.26,
+      "signes": [
+        "etape"
+      ],
+      "texte": "On 12 July 1502, da Gama arrives in force and imposes a tribute."
+    },
+    {
+      "id": "mombasa",
+      "nom": "Mombasa",
+      "pays": "KE",
+      "lat": -4.68,
+      "lon": 39.41,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Stop from 7 to 13 April 1498, amid distrust."
+    },
+    {
+      "id": "malindi",
+      "nom": "Malindi",
+      "pays": "KE",
+      "lat": -2.29,
+      "lon": 41.12,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrival on 14 April 1498. A pilot joins the fleet to cross the ocean. Back on 7 January 1499."
+    },
+    {
+      "id": "calicut",
+      "nom": "Calicut",
+      "pays": "IN",
+      "lat": 11.61,
+      "lon": 75.75,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrival on 20 May 1498. On the next voyage, in 1502, da Gama has the city bombarded."
+    },
+    {
+      "id": "cochin",
+      "nom": "Cochin",
+      "pays": "IN",
+      "lat": 9.42,
+      "lon": 76.24,
+      "signes": [
+        "etape"
+      ],
+      "texte": "An allied port in 1502. Da Gama dies here on 24 December 1524."
+    },
+    {
+      "id": "goa",
+      "nom": "Goa",
+      "pays": "IN",
+      "lat": 15.38,
+      "lon": 75.08,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Da Gama arrives in September 1524, as viceroy."
+    },
+    {
+      "id": "acores",
+      "nom": "Azores",
+      "pays": "PT",
+      "lat": 38.7,
+      "lon": -27.18,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Paulo, da Gama’s brother, dies here in 1499 on the way home."
+    }
+  ],
+  "lignes": [
+    {
+      "nom": "First voyage",
+      "couleur": "#0072ce",
+      "texte": "1497–1499: the first direct sea route from Europe to India",
+      "liaisons": [
+        {
+          "de": "lisbonne",
+          "a": "cap-vert",
+          "par": [
+            [-9.62, 38.27],
+            [-9.62, 35.77],
+            [-19.01, 27.44],
+            [-19.01, 18.81]
+          ]
+        },
+        {
+          "de": "cap-vert",
+          "a": "sainte-helene",
+          "par": [
+            [-28.76, 9.42],
+            [-28.76, -16.04],
+            [-11.69, -31.84]
+          ]
+        },
+        {
+          "de": "sainte-helene",
+          "a": "bonne-esperance",
+          "par": [
+            [17.46, -34.31]
+          ]
+        },
+        {
+          "de": "bonne-esperance",
+          "a": "mossel",
+          "par": [
+            [19.16, -35.79],
+            [22.09, -35.79]
+          ]
+        },
+        {
+          "de": "mossel",
+          "a": "mozambique",
+          "par": [
+            [23.19, -36.1],
+            [26.12, -36.1],
+            [37.7, -25.78],
+            [37.7, -18.95],
+            [40.99, -15.81]
+          ]
+        },
+        {
+          "de": "mozambique",
+          "a": "mombasa",
+          "par": [
+            [41.48, -14.52],
+            [41.48, -6.71]
+          ]
+        },
+        {
+          "de": "mombasa",
+          "a": "malindi",
+          "par": [
+            [40.14, -3.96],
+            [40.14, -3.24]
+          ]
+        },
+        {
+          "de": "malindi",
+          "a": "calicut",
+          "par": [
+            [43.8, -1.93],
+            [57.27, 11.26],
+            [75.38, 11.26]
+          ]
+        },
+        {
+          "de": "calicut",
+          "a": "cap-vert",
+          "par": [
+            [74.35, 10.25],
+            [57.95, 10.25],
+            [44.41, -3.01],
+            [43.31, -3.01],
+            [42.21, -4.08],
+            [42.21, -14.64],
+            [42.21, -15.81],
+            [38.55, -19.3],
+            [38.55, -26.12],
+            [26.48, -36.83],
+            [17.82, -36.83],
+            [-3.52, -17.44],
+            [-3.52, -11.34],
+            [-22.54, 7.28]
+          ]
+        },
+        {
+          "de": "cap-vert",
+          "a": "acores",
+          "par": [
+            [-22.54, 17.19],
+            [-27.18, 21.57]
+          ]
+        },
+        {
+          "de": "acores",
+          "a": "lisbonne",
+          "par": []
+        }
+      ]
+    },
+    {
+      "nom": "Second voyage",
+      "couleur": "#e4002b",
+      "texte": "1502–1503: an armed fleet, from Lisbon to the Malabar Coast",
+      "liaisons": [
+        {
+          "de": "lisbonne",
+          "a": "mozambique",
+          "par": [
+            [-10.47, 37.54],
+            [-10.47, 36.08],
+            [-19.86, 27.77],
+            [-19.86, 11.32],
+            [-29.62, 1.78],
+            [-29.62, -16.39],
+            [-6.32, -37.56],
+            [26.85, -37.56],
+            [39.41, -26.45],
+            [39.41, -18.95],
+            [41.97, -16.51]
+          ]
+        },
+        {
+          "de": "mozambique",
+          "a": "kilwa",
+          "par": [
+            [40.99, -9.56]
+          ]
+        },
+        {
+          "de": "kilwa",
+          "a": "calicut",
+          "par": [
+            [43.07, -6.11],
+            [58.74, 9.24],
+            [73.31, 9.24]
+          ]
+        },
+        {
+          "de": "calicut",
+          "a": "cochin",
+          "par": [
+            [75.75, 9.9]
+          ]
+        },
+        {
+          "de": "cochin",
+          "a": "lisbonne",
+          "par": [
+            [75.08, 8.29],
+            [60.26, 8.29],
+            [45.26, -6.41],
+            [45.26, -13.35],
+            [39.41, -18.95],
+            [39.41, -26.45],
+            [26.85, -37.56],
+            [17.46, -37.56],
+            [-4.37, -17.79],
+            [-4.37, -12.17],
+            [-24.37, 7.4],
+            [-24.37, 29.64],
+            [-14.86, 37.96],
+            [-9.98, 37.96]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Third voyage",
+      "couleur": "#43a558",
+      "texte": "1524: from Lisbon to Goa and Cochin. The route at sea is approximate.",
+      "liaisons": [
+        {
+          "de": "lisbonne",
+          "a": "goa",
+          "par": [
+            [-11.32, 36.81],
+            [-11.32, 36.4],
+            [-20.71, 28.1],
+            [-20.71, 11.67],
+            [-30.47, 2.14],
+            [-30.47, -16.74],
+            [-6.69, -38.29],
+            [39.29, -38.29],
+            [59.04, -20.56],
+            [59.04, -0.25]
+          ]
+        },
+        {
+          "de": "goa",
+          "a": "cochin",
+          "par": [
+            [74.04, 14.38],
+            [74.04, 11.55]
+          ]
+        }
+      ]
+    }
+  ]
+}

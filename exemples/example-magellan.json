@@ -1,0 +1,303 @@
+{
+  "format": "carte-reseau",
+  "version": 1,
+  "titre": "The first voyage around the world, from Magellan to Elcano",
+  "source": "Dates from Wikipedia. Simplified routes.",
+  "date": "2026-12-28",
+  "licence": "CC-BY-4.0",
+  "signes": {
+    "port": {
+      "nom": "Start and end",
+      "dessin": "plein"
+    },
+    "etape": {
+      "nom": "Stop",
+      "dessin": "vide"
+    },
+    "passage": {
+      "nom": "Passage",
+      "dessin": "petit"
+    }
+  },
+  "villes": [
+    {
+      "id": "sanlucar",
+      "nom": "Sanlúcar",
+      "pays": "ES",
+      "lat": 36.92,
+      "lon": -5.9,
+      "signes": [
+        "port"
+      ],
+      "texte": "Departure on 20 September 1519 with five ships and about 270 men. One ship completes the circle, on 6 September 1522."
+    },
+    {
+      "id": "canaries",
+      "nom": "Canary Islands",
+      "pays": "ES",
+      "lat": 28.1,
+      "lon": -17.12,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Stop from 26 September to 3 October 1519, to load supplies."
+    },
+    {
+      "id": "rio",
+      "nom": "Rio de Janeiro",
+      "pays": "BR",
+      "lat": -23.25,
+      "lon": -42.18,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Stop in the bay, from 13 to 27 December 1519."
+    },
+    {
+      "id": "rio-de-la-plata",
+      "nom": "Río de la Plata",
+      "lat": -36.36,
+      "lon": -55.59,
+      "signes": [
+        "etape"
+      ],
+      "texte": "The fleet reaches the estuary on 12 January 1520."
+    },
+    {
+      "id": "san-julian",
+      "nom": "San Julián",
+      "pays": "AR",
+      "lat": -49.99,
+      "lon": -68.15,
+      "signes": [
+        "etape"
+      ],
+      "texte": "The fleet winters here from 31 March 1520. A mutiny fails."
+    },
+    {
+      "id": "detroit",
+      "nom": "Strait of Magellan",
+      "lat": -52.61,
+      "lon": -69.68,
+      "signes": [
+        "passage"
+      ],
+      "texte": "Entered on 21 October 1520, left for the Pacific on 28 November."
+    },
+    {
+      "id": "guam",
+      "nom": "Guam",
+      "lat": 13.38,
+      "lon": 144.77,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrival on 6 March 1521, after 98 days in the Pacific. The island is home to the Chamorro people."
+    },
+    {
+      "id": "cebu",
+      "nom": "Cebu",
+      "pays": "PH",
+      "lat": 10.31,
+      "lon": 124.04,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrival on 7 April 1521. Magellan is killed on 27 April on the nearby island of Mactan."
+    },
+    {
+      "id": "brunei",
+      "nom": "Brunei",
+      "pays": "BN",
+      "lat": 5.01,
+      "lon": 114.29,
+      "signes": [
+        "etape"
+      ],
+      "texte": "The two remaining ships look for supplies here in 1521."
+    },
+    {
+      "id": "tidore",
+      "nom": "Tidore",
+      "pays": "ID",
+      "lat": 1.07,
+      "lon": 126.85,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrival in the Moluccas on 8 November 1521, to buy cloves. The Victoria leaves alone on 21 December."
+    },
+    {
+      "id": "timor",
+      "nom": "Timor",
+      "lat": -8.38,
+      "lon": 124.77,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Last stop before the Indian Ocean, from 25 January 1522."
+    },
+    {
+      "id": "bonne-esperance",
+      "nom": "Cape of Good Hope",
+      "pays": "ZA",
+      "lat": -35.05,
+      "lon": 18.31,
+      "signes": [
+        "passage"
+      ],
+      "texte": "The Victoria rounds it in May 1522."
+    },
+    {
+      "id": "cap-vert",
+      "nom": "Cape Verde",
+      "pays": "CV",
+      "lat": 15.42,
+      "lon": -22.55,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Stop on 9 July 1522, for lack of food."
+    }
+  ],
+  "lignes": [
+    {
+      "nom": "Magellan",
+      "couleur": "#e4002b",
+      "texte": "1519–1521: from Spain to the Philippines, heading west",
+      "liaisons": [
+        {
+          "de": "sanlucar",
+          "a": "canaries",
+          "par": [
+            [-6.57, 35.87],
+            [-12.91, 30.3],
+            [-15.35, 28.1]
+          ]
+        },
+        {
+          "de": "canaries",
+          "a": "rio",
+          "par": [
+            [-18.4, 26.93],
+            [-19.98, 25.48],
+            [-19.98, -1.87],
+            [-41.69, -22.79]
+          ]
+        },
+        {
+          "de": "rio",
+          "a": "rio-de-la-plata",
+          "par": [
+            [-42.18, -24.38]
+          ]
+        },
+        {
+          "de": "rio-de-la-plata",
+          "a": "san-julian",
+          "par": [
+            [-55.59, -40.02]
+          ]
+        },
+        {
+          "de": "san-julian",
+          "a": "detroit",
+          "par": [
+            [-68.15, -51.49]
+          ]
+        },
+        {
+          "de": "detroit",
+          "a": "guam",
+          "par": [
+            [-73.27, -52.61],
+            [-78.15, -48.97],
+            [-78.15, -35.05],
+            [-90.96, -23.53],
+            [-120.84, -23.53],
+            [-158.95, 13.38]
+          ]
+        },
+        {
+          "de": "guam",
+          "a": "cebu",
+          "par": [
+            [130.38, 13.38],
+            [126.36, 9.48],
+            [124.9, 9.48]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Elcano",
+      "couleur": "#0072ce",
+      "texte": "1521–1522: from the Philippines to Spain, completing the circle",
+      "liaisons": [
+        {
+          "de": "cebu",
+          "a": "brunei",
+          "par": [
+            [124.04, 9.54],
+            [123.55, 9.07],
+            [121.24, 9.07],
+            [119.84, 7.7],
+            [117.03, 7.7]
+          ]
+        },
+        {
+          "de": "brunei",
+          "a": "tidore",
+          "par": [
+            [117.03, 7.7],
+            [120.08, 7.7]
+          ]
+        },
+        {
+          "de": "tidore",
+          "a": "timor",
+          "par": [
+            [126.85, -0.61],
+            [125.2, -2.23],
+            [125.2, -7.48]
+          ]
+        },
+        {
+          "de": "timor",
+          "a": "bonne-esperance",
+          "par": [
+            [124.16, -7.9],
+            [122.21, -9.8],
+            [122.21, -10.51],
+            [120.99, -11.7],
+            [117.58, -11.7],
+            [89.9, -37.15],
+            [20.75, -37.15]
+          ]
+        },
+        {
+          "de": "bonne-esperance",
+          "a": "cap-vert",
+          "par": [
+            [-2.54, -15.93],
+            [-2.54, -9.56],
+            [-22.54, 10.02]
+          ]
+        },
+        {
+          "de": "cap-vert",
+          "a": "sanlucar",
+          "par": [
+            [-22.54, 17.19],
+            [-25.1, 19.62],
+            [-25.1, 31.82],
+            [-21.45, 35.03],
+            [-10.47, 35.03],
+            [-9.49, 35.87],
+            [-6.57, 35.87]
+          ]
+        }
+      ]
+    }
+  ]
+}
