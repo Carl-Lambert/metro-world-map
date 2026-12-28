@@ -1,0 +1,110 @@
+{
+  "format": "carte-reseau",
+  "version": 1,
+  "titre": "Exemple de réseau",
+  "date": "2026-12-28",
+  "licence": "CC-BY-4.0",
+  "signes": {
+    "principal": {
+      "nom": "Site principal",
+      "dessin": "plein"
+    },
+    "relais": {
+      "nom": "Relais",
+      "dessin": "vide"
+    }
+  },
+  "villes": [
+    {
+      "id": "paris",
+      "nom": "Paris",
+      "pays": "FR",
+      "lat": 48.86,
+      "lon": 2.35,
+      "signes": [
+        "principal"
+      ],
+      "texte": "Le point de départ."
+    },
+    {
+      "id": "londres",
+      "nom": "Londres",
+      "pays": "GB",
+      "lat": 51.51,
+      "lon": -0.13,
+      "signes": [
+        "relais"
+      ]
+    },
+    {
+      "id": "new-york",
+      "nom": "New York",
+      "pays": "US",
+      "lat": 40.71,
+      "lon": -74.01,
+      "signes": [
+        "relais"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "nom": "Tokyo",
+      "pays": "JP",
+      "lat": 35.68,
+      "lon": 139.69,
+      "signes": [
+        "principal"
+      ],
+      "texte": "La liaison sort à gauche de la carte et rentre à droite."
+    },
+    {
+      "id": "san-francisco",
+      "nom": "San Francisco",
+      "pays": "US",
+      "lat": 37.77,
+      "lon": -122.42,
+      "signes": [
+        "relais"
+      ]
+    }
+  ],
+  "lignes": [
+    {
+      "nom": "Atlantique",
+      "couleur": "#0050d7",
+      "texte": "De Paris à New York, par Londres",
+      "liaisons": [
+        {
+          "de": "paris",
+          "a": "londres"
+        },
+        {
+          "de": "londres",
+          "a": "new-york",
+          "style": "pointille",
+          "par": [
+            [
+              -20,
+              49
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Pacifique",
+      "couleur": "#e4002b",
+      "texte": "De New York à Tokyo, par San Francisco",
+      "liaisons": [
+        {
+          "de": "new-york",
+          "a": "san-francisco"
+        },
+        {
+          "de": "san-francisco",
+          "a": "tokyo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "format": "carte-reseau",
+  "version": 1,
+  "titre": "The four voyages of Christopher Columbus",
+  "source": "Dates from Wikipedia and American Journeys. Simplified routes.",
+  "date": "2026-12-28",
+  "licence": "CC-BY-4.0",
+  "signes": {
+    "europe": {
+      "nom": "European port",
+      "dessin": "plein"
+    },
+    "etape": {
+      "nom": "Stop",
+      "dessin": "vide"
+    }
+  },
+  "villes": [
+    {
+      "id": "palos",
+      "nom": "Palos",
+      "pays": "ES",
+      "lat": 37.54,
+      "lon": -5.9,
+      "signes": [
+        "europe"
+      ],
+      "texte": "Departure on 3 August 1492 with three ships, return on 15 March 1493."
+    },
+    {
+      "id": "sanlucar",
+      "nom": "Sanlúcar",
+      "pays": "ES",
+      "lat": 36.92,
+      "lon": -5.9,
+      "signes": [
+        "europe"
+      ],
+      "texte": "Start of the third voyage on 30 May 1498, end of the fourth on 7 November 1504."
+    },
+    {
+      "id": "cadix",
+      "nom": "Cádiz",
+      "pays": "ES",
+      "lat": 36.34,
+      "lon": -5.47,
+      "signes": [
+        "europe"
+      ],
+      "texte": "Seventeen ships leave in September 1493 and Columbus returns on 11 June 1496. The fourth voyage leaves in May 1502."
+    },
+    {
+      "id": "lisbonne",
+      "nom": "Lisbon",
+      "pays": "PT",
+      "lat": 38.7,
+      "lon": -9.1,
+      "signes": [
+        "europe"
+      ],
+      "texte": "Back in Europe on 4 March 1493, after a stop in the Azores."
+    },
+    {
+      "id": "canaries",
+      "nom": "Canary Islands",
+      "pays": "ES",
+      "lat": 28.1,
+      "lon": -17.12,
+      "signes": [
+        "etape"
+      ],
+      "texte": "The last stop before crossing the ocean."
+    },
+    {
+      "id": "cap-vert",
+      "nom": "Cape Verde",
+      "pays": "CV",
+      "lat": 15.42,
+      "lon": -22.55,
+      "signes": [
+        "etape"
+      ],
+      "texte": "A stop further south, before the 1498 crossing."
+    },
+    {
+      "id": "guanahani",
+      "nom": "Guanahani",
+      "pays": "BS",
+      "lat": 23.51,
+      "lon": -74.49,
+      "signes": [
+        "etape"
+      ],
+      "texte": "First land reached, on 12 October 1492. The island, already inhabited, is probably San Salvador in the Bahamas."
+    },
+    {
+      "id": "cuba",
+      "nom": "Cuba",
+      "pays": "CU",
+      "lat": 21.0,
+      "lon": -75.96,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Columbus follows the coast from late October 1492."
+    },
+    {
+      "id": "la-navidad",
+      "nom": "La Navidad",
+      "pays": "HT",
+      "lat": 19.45,
+      "lon": -72.91,
+      "signes": [
+        "etape"
+      ],
+      "texte": "The Santa María is wrecked. Its timber is used to build a fort."
+    },
+    {
+      "id": "dominique",
+      "nom": "Dominica",
+      "lat": 16.55,
+      "lon": -64.07,
+      "signes": [
+        "etape"
+      ],
+      "texte": "First island reached on the second voyage, on 3 November 1493."
+    },
+    {
+      "id": "porto-rico",
+      "nom": "Puerto Rico",
+      "pays": "PR",
+      "lat": 18.35,
+      "lon": -67.05,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Columbus lands there in November 1493."
+    },
+    {
+      "id": "la-isabela",
+      "nom": "La Isabela",
+      "pays": "DO",
+      "lat": 19.45,
+      "lon": -70.96,
+      "signes": [
+        "etape"
+      ],
+      "texte": "A Spanish colony founded after La Navidad was destroyed."
+    },
+    {
+      "id": "jamaique",
+      "nom": "Jamaica",
+      "pays": "JM",
+      "lat": 18.35,
+      "lon": -77.18,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Explored in 1494. Columbus is stranded there in June 1503 and waits a year for rescue."
+    },
+    {
+      "id": "trinite",
+      "nom": "Trinidad",
+      "pays": "TT",
+      "lat": 11.32,
+      "lon": -62.05,
+      "signes": [
+        "etape"
+      ],
+      "texte": "The island is reached around 31 July 1498, just before the coast of Venezuela."
+    },
+    {
+      "id": "saint-domingue",
+      "nom": "Santo Domingo",
+      "pays": "DO",
+      "lat": 18.5,
+      "lon": -69.9,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrested in 1500 at the end of the third voyage, Columbus is sent back to Spain."
+    },
+    {
+      "id": "martinique",
+      "nom": "Martinique",
+      "lat": 14.79,
+      "lon": -64.07,
+      "signes": [
+        "etape"
+      ],
+      "texte": "First stop after the 1502 crossing."
+    },
+    {
+      "id": "honduras",
+      "nom": "Honduras",
+      "pays": "HN",
+      "lat": 15.67,
+      "lon": -85.71,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Arrival at the island of Guanaja on 30 July 1502."
+    },
+    {
+      "id": "cote-de-panama",
+      "nom": "Coast of Panama",
+      "pays": "PA",
+      "lat": 9.36,
+      "lon": -79.86,
+      "signes": [
+        "etape"
+      ],
+      "texte": "Columbus looks for a passage to the west here in late 1502."
+    }
+  ],
+  "lignes": [
+    {
+      "nom": "First voyage",
+      "couleur": "#e4002b",
+      "texte": "1492–1493: from Palos to the Bahamas, Cuba and Haiti",
+      "liaisons": [
+        {
+          "de": "palos",
+          "a": "canaries",
+          "par": [
+            [-6.57, 35.87],
+            [-12.91, 30.3],
+            [-15.35, 28.1]
+          ]
+        },
+        {
+          "de": "canaries",
+          "a": "guanahani",
+          "par": [
+            [-19.01, 28.1],
+            [-24.01, 23.51]
+          ]
+        },
+        {
+          "de": "guanahani",
+          "a": "cuba",
+          "par": [
+            [-73.58, 22.65],
+            [-73.58, 21.8],
+            [-74.43, 21.0]
+          ]
+        },
+        {
+          "de": "cuba",
+          "a": "la-navidad",
+          "par": [
+            [-74.43, 21.0],
+            [-73.58, 20.19]
+          ]
+        },
+        {
+          "de": "la-navidad",
+          "a": "lisbonne",
+          "par": [
+            [-72.91, 20.54],
+            [-68.4, 24.75],
+            [-68.4, 28.54],
+            [-59.25, 36.61],
+            [-11.63, 36.61]
+          ]
+        },
+        {
+          "de": "lisbonne",
+          "a": "palos",
+          "par": [
+            [-9.74, 38.16],
+            [-9.74, 37.13],
+            [-8.27, 35.87],
+            [-6.57, 35.87]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Second voyage",
+      "couleur": "#0072ce",
+      "texte": "1493–1496: from Cádiz to the Antilles and Jamaica",
+      "liaisons": [
+        {
+          "de": "cadix",
+          "a": "canaries",
+          "par": [
+            [-6.57, 35.87],
+            [-12.91, 30.3],
+            [-15.35, 28.1]
+          ]
+        },
+        {
+          "de": "canaries",
+          "a": "dominique",
+          "par": [
+            [-17.79, 27.49],
+            [-29.49, 16.55]
+          ]
+        },
+        {
+          "de": "dominique",
+          "a": "porto-rico",
+          "par": [
+            [-65.16, 16.55]
+          ]
+        },
+        {
+          "de": "porto-rico",
+          "a": "la-isabela",
+          "par": [
+            [-68.21, 19.45],
+            [-68.64, 20.19],
+            [-70.16, 20.19]
+          ]
+        },
+        {
+          "de": "la-isabela",
+          "a": "jamaique",
+          "par": [
+            [-71.75, 20.19],
+            [-73.52, 20.19],
+            [-74.37, 19.39],
+            [-75.47, 18.35]
+          ]
+        },
+        {
+          "de": "la-isabela",
+          "a": "cadix",
+          "par": [
+            [-70.16, 20.19],
+            [-66.57, 23.56],
+            [-66.57, 27.71],
+            [-57.42, 35.82],
+            [-6.81, 35.82]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Third voyage",
+      "couleur": "#43a558",
+      "texte": "1498–1500: from Sanlúcar to Trinidad and Santo Domingo",
+      "liaisons": [
+        {
+          "de": "sanlucar",
+          "a": "canaries",
+          "par": [
+            [-6.57, 35.87],
+            [-12.91, 30.3],
+            [-15.35, 28.1]
+          ]
+        },
+        {
+          "de": "canaries",
+          "a": "cap-vert",
+          "par": [
+            [-17.79, 27.49],
+            [-22.54, 23.11]
+          ]
+        },
+        {
+          "de": "cap-vert",
+          "a": "trinite",
+          "par": [
+            [-26.81, 11.32]
+          ]
+        },
+        {
+          "de": "trinite",
+          "a": "saint-domingue",
+          "par": [
+            [-62.91, 12.14],
+            [-62.91, 14.09],
+            [-65.29, 14.09]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Fourth voyage",
+      "couleur": "#7a35d6",
+      "texte": "1502–1504: from Cádiz to Central America",
+      "liaisons": [
+        {
+          "de": "cadix",
+          "a": "canaries",
+          "par": [
+            [-6.57, 35.87],
+            [-12.91, 30.3],
+            [-15.35, 28.1]
+          ]
+        },
+        {
+          "de": "canaries",
+          "a": "martinique",
+          "par": [
+            [-17.79, 27.49],
+            [-31.32, 14.79]
+          ]
+        },
+        {
+          "de": "martinique",
+          "a": "saint-domingue",
+          "par": [
+            [-66.02, 14.79]
+          ]
+        },
+        {
+          "de": "saint-domingue",
+          "a": "honduras",
+          "par": [
+            [-71.87, 16.66],
+            [-84.68, 16.66]
+          ]
+        },
+        {
+          "de": "honduras",
+          "a": "cote-de-panama",
+          "par": [
+            [-85.1, 16.37],
+            [-83.64, 16.37],
+            [-82.54, 15.32],
+            [-82.54, 11.97]
+          ]
+        },
+        {
+          "de": "cote-de-panama",
+          "a": "jamaique",
+          "par": [
+            [-78.52, 10.67],
+            [-77.18, 11.97]
+          ]
+        },
+        {
+          "de": "jamaique",
+          "a": "saint-domingue",
+          "par": [
+            [-76.38, 17.59],
+            [-70.9, 17.59]
+          ]
+        },
+        {
+          "de": "saint-domingue",
+          "a": "sanlucar",
+          "par": [
+            [-68.7, 19.39],
+            [-68.7, 20.65],
+            [-64.74, 24.35],
+            [-64.74, 27.32],
+            [-56.08, 35.03],
+            [-10.47, 35.03],
+            [-9.49, 35.87],
+            [-6.57, 35.87]
+          ]
+        }
+      ]
+    }
+  ]
+}

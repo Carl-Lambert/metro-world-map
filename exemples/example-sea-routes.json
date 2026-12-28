@@ -1,0 +1,302 @@
+{
+  "format": "carte-reseau",
+  "version": 1,
+  "titre": "Four sea routes",
+  "source": "Simplified routes, as an example",
+  "date": "2026-12-28",
+  "licence": "CC-BY-4.0",
+  "signes": {
+    "port": {
+      "nom": "Port",
+      "dessin": "plein"
+    },
+    "passage": {
+      "nom": "Canal or strait",
+      "dessin": "vide"
+    }
+  },
+  "villes": [
+    {
+      "id": "rotterdam",
+      "nom": "Rotterdam",
+      "pays": "NL",
+      "lat": 51.9,
+      "lon": 4.5,
+      "signes": [
+        "port"
+      ],
+      "texte": "At the mouth of the Rhine and Meuse, the gateway to northern Europe."
+    },
+    {
+      "id": "gibraltar",
+      "nom": "Gibraltar",
+      "lat": 35.9,
+      "lon": -5.6,
+      "signes": [
+        "passage"
+      ],
+      "texte": "The strait between the Mediterranean and the Atlantic."
+    },
+    {
+      "id": "suez",
+      "nom": "Suez",
+      "pays": "EG",
+      "lat": 29.97,
+      "lon": 32.55,
+      "signes": [
+        "passage"
+      ],
+      "texte": "The canal, opened in 1869, links the Mediterranean to the Red Sea."
+    },
+    {
+      "id": "colombo",
+      "nom": "Colombo",
+      "pays": "LK",
+      "lat": 6.9,
+      "lon": 80.15,
+      "signes": [
+        "port"
+      ],
+      "texte": "A stop between the Red Sea and the Strait of Malacca."
+    },
+    {
+      "id": "singapour",
+      "nom": "Singapore",
+      "pays": "SG",
+      "lat": 1.26,
+      "lon": 104.15,
+      "signes": [
+        "port"
+      ],
+      "texte": "The world’s second-largest container port in 2024."
+    },
+    {
+      "id": "shanghai",
+      "nom": "Shanghai",
+      "pays": "CN",
+      "lat": 31.2,
+      "lon": 121.5,
+      "signes": [
+        "port"
+      ],
+      "texte": "The world’s largest container port in 2024."
+    },
+    {
+      "id": "le-cap",
+      "nom": "Cape Town",
+      "pays": "ZA",
+      "lat": -33.59,
+      "lon": 18.49,
+      "signes": [
+        "port"
+      ],
+      "texte": "The longer route, with no canal, goes around the south of Africa."
+    },
+    {
+      "id": "los-angeles",
+      "nom": "Los Angeles",
+      "pays": "US",
+      "lat": 34.1,
+      "lon": -118.2,
+      "signes": [
+        "port"
+      ],
+      "texte": "Together with neighbouring Long Beach, the largest container hub in the United States."
+    },
+    {
+      "id": "panama",
+      "nom": "Panama",
+      "pays": "PA",
+      "lat": 9.0,
+      "lon": -79.5,
+      "signes": [
+        "passage"
+      ],
+      "texte": "The canal, opened in 1914, links the Atlantic to the Pacific."
+    },
+    {
+      "id": "new-york",
+      "nom": "New York",
+      "pays": "US",
+      "lat": 40.7,
+      "lon": -74.0,
+      "signes": [
+        "port"
+      ],
+      "texte": "The start of the way to the Pacific, through the Caribbean."
+    }
+  ],
+  "lignes": [
+    {
+      "nom": "Via Suez",
+      "couleur": "#0072ce",
+      "texte": "From Rotterdam to Shanghai through the Suez Canal",
+      "liaisons": [
+        {
+          "de": "rotterdam",
+          "a": "gibraltar",
+          "par": [
+            [3.55, 51.9],
+            [1.73, 50.56],
+            [-1.32, 50.56],
+            [-3.27, 49.09],
+            [-5.35, 49.09],
+            [-5.96, 48.63],
+            [-5.96, 46.12],
+            [-10.47, 42.52],
+            [-10.47, 36.87],
+            [-9.19, 35.77]
+          ]
+        },
+        {
+          "de": "gibraltar",
+          "a": "suez",
+          "par": [
+            [-4.37, 35.77],
+            [-4.01, 36.08],
+            [-2.24, 36.08],
+            [-0.41, 37.65],
+            [11.18, 37.65],
+            [13.92, 35.29],
+            [16.36, 35.29],
+            [17.58, 34.23],
+            [29.77, 34.23],
+            [32.27, 32.04]
+          ]
+        },
+        {
+          "de": "suez",
+          "a": "colombo",
+          "par": [
+            [32.55, 29.48],
+            [34.96, 27.27],
+            [34.96, 25.76],
+            [37.58, 23.34],
+            [37.58, 20.65],
+            [41.66, 16.78],
+            [41.66, 14.62],
+            [44.04, 12.32],
+            [66.79, 12.32],
+            [73.19, 6.09],
+            [79.16, 6.09]
+          ]
+        },
+        {
+          "de": "colombo",
+          "a": "singapour",
+          "par": [
+            [79.29, 5.97],
+            [80.14, 5.13],
+            [91.97, 5.13],
+            [93.43, 6.57],
+            [97.15, 6.57],
+            [102.64, 1.19]
+          ]
+        },
+        {
+          "de": "singapour",
+          "a": "shanghai",
+          "par": [
+            [105.75, 1.19],
+            [105.75, 2.98],
+            [112.09, 9.18],
+            [112.09, 17.19],
+            [117.58, 22.37],
+            [120.02, 24.64],
+            [123.07, 27.44],
+            [123.07, 30.46]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Via the Cape",
+      "couleur": "#e08027",
+      "texte": "From Rotterdam to Singapore around Africa",
+      "liaisons": [
+        {
+          "de": "rotterdam",
+          "a": "le-cap",
+          "par": [
+            [3.55, 51.9],
+            [1.73, 50.56],
+            [-1.32, 50.56],
+            [-3.27, 49.09],
+            [-5.35, 49.09],
+            [-5.96, 48.63],
+            [-5.96, 46.12],
+            [-10.47, 42.52],
+            [-12.91, 40.51],
+            [-12.91, 33.97],
+            [-25.71, 22.37],
+            [-25.71, 10.73],
+            [-3.15, -11.34],
+            [-3.15, -16.04],
+            [15.87, -33.56]
+          ]
+        },
+        {
+          "de": "le-cap",
+          "a": "singapour",
+          "par": [
+            [18.49, -36.1],
+            [26.12, -36.1],
+            [39.53, -31.84],
+            [63.31, -9.56],
+            [77.34, -9.56],
+            [91.97, 4.77],
+            [93.43, 6.21],
+            [97.15, 6.57],
+            [102.64, 1.19]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Pacific",
+      "couleur": "#7a35d6",
+      "texte": "From Shanghai to Los Angeles, off one edge of the map and back on the other",
+      "liaisons": [
+        {
+          "de": "shanghai",
+          "a": "los-angeles",
+          "par": [
+            [123.68, 29.26],
+            [141.97, 29.26]
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "Via Panama",
+      "couleur": "#e4002b",
+      "texte": "From New York to Los Angeles through the Panama Canal",
+      "liaisons": [
+        {
+          "de": "new-york",
+          "a": "panama",
+          "par": [
+            [-72.05, 39.09],
+            [-72.05, 21.91],
+            [-74.25, 19.85],
+            [-74.25, 14.26],
+            [-78.76, 9.9]
+          ]
+        },
+        {
+          "de": "panama",
+          "a": "los-angeles",
+          "par": [
+            [-79.49, 6.86],
+            [-86.08, 6.86],
+            [-93.4, 10.13],
+            [-98.27, 14.85],
+            [-108.03, 14.85],
+            [-122.66, 28.54],
+            [-122.66, 31.28]
+          ]
+        }
+      ]
+    }
+  ]
+}
