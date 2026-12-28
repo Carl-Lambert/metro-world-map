@@ -1,52 +1,50 @@
-# Carte du monde façon métro
+# Metro-style world map
 
-[English](README.en.md)
+[Français](README.fr.md)
 
-Une carte du monde dessinée comme un plan de métro : droites, angles à 45°, arrondis et stations carrées. On y suit huit grandes lignes, et on y crée son propre réseau.
+A world map drawn like a metro map: straight lines, 45° angles, rounded corners and square stations. Follow eight famous lines, or create your own network.
 
-![La carte du monde avec huit grandes lignes en couleur](carte-monde.svg)
+![World map with eight famous lines in colour](carte-monde.svg)
 
-## Essayer
+## Try it
 
-**En ligne :** [carl-lambert.github.io/metro-world-map](https://carl-lambert.github.io/metro-world-map/)
+**Online:** [carl-lambert.github.io/metro-world-map/en.html](https://carl-lambert.github.io/metro-world-map/en.html)
 
-**Sans connexion :** télécharge le dossier, puis ouvre `index.html` dans un navigateur. Rien à installer.
+**Offline:** download the folder, then open `en.html` in a browser. There is nothing to install.
 
-- `index.html` présente le projet.
-- `carte-monde-interactive.html` est la carte. Ce fichier suffit à lui seul.
-- `world-map-interactive.html` est la même carte en anglais.
+- `en.html` presents the project.
+- `world-map-interactive.html` is the map. It works on its own.
+- `carte-monde-interactive.html` is the same map in French.
 
-## Créer son réseau
+## Create your network
 
-1. Dans la carte, clique sur **Modifier**.
-2. Place tes villes et relie-les.
-3. Sous **Légende**, nomme jusqu'à 3 signes, puis coche-les ville par ville.
-4. Remplis **Créer le fichier de mon réseau** et partage le fichier `.json` obtenu.
+1. In the map, click **Edit**.
+2. Place your cities and connect them.
+3. Under **Legend**, name up to 3 symbols, then tick them city by city.
+4. Fill in **Create my network file** and share the resulting `.json` file.
 
-Pour ouvrir le fichier de quelqu'un d'autre : **Modifier**, puis **Ouvrir un réseau**. Le format et ses 21 règles sont dans [regles-reseau.md](regles-reseau.md).
+To open someone else's file: **Edit**, then **Open a network**. The format and its 21 rules are in [network-rules.md](network-rules.md).
 
-## Exemples
+## Examples
 
-| Fichier | Contenu |
+| File | Content |
 |---|---|
-| [exemple-reseau.json](exemples/exemple-reseau.json) | Un petit réseau pour débuter |
-| [exemple-marin.json](exemples/exemple-marin.json) | Quatre routes de la mer |
-| [exemple-colomb.json](exemples/exemple-colomb.json) | Les quatre voyages de Christophe Colomb |
+| [example-network.json](exemples/example-network.json) | A small network to start with |
+| [example-sea-routes.json](exemples/example-sea-routes.json) | Four sea routes |
+| [example-columbus.json](exemples/example-columbus.json) | The four voyages of Christopher Columbus |
 
-Les mêmes exemples existent en anglais dans le dossier `exemples`.
+## Privacy
 
-## Vie privée
+The map sends nothing over the Internet. Your work is kept in your browser, on your device.
 
-La carte n'envoie rien sur Internet. Ton travail est gardé dans ton navigateur, sur ton appareil.
+## Known limits
 
-## Limites connues
-
-- La carte française et la carte anglaise gardent chacune leur travail. Pour passer de l'une à l'autre, crée un fichier de réseau puis ouvre-le.
-- Douze micro-États ne sont pas dessinés, pour rester lisible.
-- Les tracés sont simplifiés. Ils ne servent pas à naviguer.
+- The English and French maps each keep their own work. To move from one to the other, create a network file and open it.
+- Twelve microstates are left out to keep the map readable.
+- Routes are simplified and not for navigation.
 
 ## Licences
 
-Le code est sous licence MIT, le dessin de la carte sous CC BY 4.0, la police Brusseleir sous SIL Open Font License 1.1. Le détail est dans [LICENCES.md](LICENCES.md).
+The code is under the MIT licence, the map drawing under CC BY 4.0, and the Brusseleir typeface under the SIL Open Font License 1.1. See [LICENCES.en.md](LICENCES.en.md).
 
-Pour citer le dessin : « Carte du monde façon métro, Carl Lambert, CC BY 4.0 ».
+To credit the drawing: "Metro-style world map, Carl Lambert, CC BY 4.0".
